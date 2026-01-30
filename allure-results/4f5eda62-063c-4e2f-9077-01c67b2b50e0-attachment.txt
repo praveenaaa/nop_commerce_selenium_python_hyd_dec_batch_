@@ -1,0 +1,1 @@
+[32mINFO    [0m test_logger:test_add_customer_ddt.py:14 Adding customer: test7@gmail.com
